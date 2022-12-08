@@ -1,0 +1,5 @@
+Below are the results of running Test Render with default 2M triangle sphere on various graphics cards:
+
+| Manufacturer | Model                   | Driver version    | Screen resolution | MeshInspector | FPS                   |
+|--------------+-------------------------+-------------------+-------------------+---------------+-----------------------+
+| Nvidia       | GeForce GTX Titan X     | 516.94            | 1900x1200         |0.0.127.22     | 60 (Maximal)          |
