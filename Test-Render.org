@@ -8,6 +8,8 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Intel        | HD Graphics 620         | 30.0.100.9865     | 1920 x 1080       |      | 0.0.127.29    | Windows 10   | 22                 |
 | Intel        | HD Graphics 520         | 25.20.100.6518    | 1366 x 768        |      | 0.0.127.22    | Windows 10   | 29                 |
 | AMD          | Radeon Vega 8 (Cezanne) | 5.15.0-56-generic | 1440 x 900        |      | 0.0.127.22    | Ubuntu 22.04 | 23                 |
-| Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200       |   8  | 0.0.127.35    | Windows 10   | 12                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200       |  Off | 0.0.127.35    | Windows 10   | 20                 |
+| Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200       |   8  | 0.0.127.35    | Windows 10   | 12                 |
 | Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440       |      | 0.0.127.22    | Ventura 13.0 | 20                 |
+| Nvidia       | GeForce 310M            | 342.01            | 1366 x 768        |  Off | 0.0.127.36    | Windows 10   | 15                 |
+| Nvidia       | GeForce 310M            | 342.01            | 1366 x 768        |   8  | 0.0.127.36    | Windows 10   | 8                  |
