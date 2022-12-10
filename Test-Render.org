@@ -14,3 +14,4 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440       |      | 0.0.127.22    | Ventura 13.0 | 20                 |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768        |  Off | 0.0.127.36    | Windows 10   | 15                 |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768        |   8  | 0.0.127.36    | Windows 10   | 8                  |
+| Nvidia       | GeForce GTX 1050 Ti     | 526.98 Game Ready | 1920 x 1080       |      | 0.0.127.36    | Windows 10   | 60 (Maximal)       |
