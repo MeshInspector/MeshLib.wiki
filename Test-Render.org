@@ -6,7 +6,7 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Nvidia       | GeForce GTX 1080 Ti     | 510.60            | 2560 x 1440       |      | 0.0.127.22    | Ubuntu 20.04 | 60 (Maximal)       |
 | Intel        | HD Graphics 620         | 30.0.100.9865     | 2560 x 1440       |      | 0.0.127.29    | Windows 10   | 16                 |
 | Intel        | HD Graphics 620         | 30.0.100.9865     | 1920 x 1080       |      | 0.0.127.29    | Windows 10   | 22                 |
-| Intel        | HD Graphics 520         | 25.20.100.6518    | 1366 x 768        |  Off | 0.0.127.36    | Windows 10   | 43.0               |
+| Intel        | HD Graphics 520         | 25.20.100.6518    | 1366 x 768        |  Off | 0.0.127.42    | Windows 10   | 43.0               |
 | Intel        | HD Graphics 520         | 25.20.100.6518    | 1366 x 768        |   8  | 0.0.127.42    | Windows 10   | 27.2               |
 | AMD          | Radeon Vega 8 (Cezanne) | 5.15.0-56-generic | 1440 x 900        |      | 0.0.127.22    | Ubuntu 22.04 | 23                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200       |  Off | 0.0.127.35    | Windows 10   | 20                 |
