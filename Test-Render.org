@@ -18,5 +18,9 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Nvidia       | GeForce GTX 1050 Ti     | 526.98 Game Ready | 1920 x 1080           |      | 0.0.127.36    | Windows 10   | 60 (Maximal)       |
 | Nvidia       | GeForce MX 450          | 526.56 Game Ready | 3840 x 2160 zoom 150% |      | 0.0.127.43    | Windows 11   | 44.2               |
 | Nvidia       | GeForce RTX 3070 Laptop | 527.56 Game Ready | 1920 x 1080 zoom 125% |   8  | 0.0.128.2     | Windows 11   | 237.7              |
+| Intel        | UHD Graphics            | 31.0.101.2114     | 1920 x 1080 zoom 125% |  Off | 0.0.128.2     | Windows 11   | 48                 |
 | Intel        | UHD Graphics            | 31.0.101.2114     | 1920 x 1080 zoom 125% |   8  | 0.0.128.2     | Windows 11   | 30.4               |
+| Intel        | HD Graphics 530         | 31.0.101.2111     | 2560 x 1440           |   8  | 0.0.128.2     | Windows 10   | 21.9               |
+| Intel        | HD Graphics 530         | 31.0.101.2111     | 2560 x 1440           |  Off | 0.0.128.2     | Windows 10   | 35.8               |
+| Nvidia       | GeForce GTX 970         | 516.94            | 2560 x 1440           |   8  | 0.0.128.2     | Windows 11   | 60 (Maximal)       |
 
