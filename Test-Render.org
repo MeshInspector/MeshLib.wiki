@@ -12,7 +12,7 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | AMD          | Radeon Vega 8 (Cezanne) | 5.15.0-56-generic | 1440 x 900            |   8  | 0.0.127.43    | Ubuntu 22.04 | 34                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200           |  Off | 0.0.127.35    | Windows 10   | 20                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200           |   8  | 0.0.127.35    | Windows 10   | 12                 |
-| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |      | 0.0.127.22    | Ventura 13.0 | 20                 |
+| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |  Off | 0.0.128.2    | Ventura 13.0 | 66                 |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768            |  Off | 0.0.127.36    | Windows 10   | 15                 |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768            |   8  | 0.0.127.36    | Windows 10   | 8                  |
 | Nvidia       | GeForce GTX 1050 Ti     | 526.98 Game Ready | 1920 x 1080           |      | 0.0.127.36    | Windows 10   | 60 (Maximal)       |
