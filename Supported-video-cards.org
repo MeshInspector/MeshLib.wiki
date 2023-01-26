@@ -1,6 +1,6 @@
-MeshRUs has been tested on graphics cards as follows:
+MeshLib has been tested on graphics cards as follows:
 
-| Manufacturer | Model                   | Driver version    | MeshRUs version | Comments              |
+| Manufacturer | Model                   | Driver version    | MeshLib version | Comments              |
 |--------------+-------------------------+-------------------+-----------------+----------------------+
 | Nvidia       | GeForce RTX 2060        | 452.06            | 2020.10.13      | works fine, no issues |
 | Nvidia       | GeForce GTX Titan X     | 441.12            | 2020.10.13      | works fine, no issues |
