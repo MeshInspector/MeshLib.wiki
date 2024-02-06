@@ -47,3 +47,24 @@ ProgressBar::nextTask( "Converting object A" ); auto gridA = convert( *objA_->ob
 ProgressBar::nextTask( "Converting object A" ); 
 auto gridA = convert( *objA_->objectMesh );
 ```
+
+## Enum flags
+
+Use the `MR_MAKE_FLAG_OPERATORS` macro:
+
+```cpp
+#include "MRMesh/MRFlagOperators.h"
+
+enum class MyFlags
+{
+    Foo = 1 << 0,
+    Bar = 1 << 1,
+};
+MR_MAKE_FLAG_OPERATORS( MyFlags )
+```
+
+The macro generates all common operators for flags (`&`, `|`, `~`, multiplication by `bool`).
+
+Don't use a plain `enum`, prefer `enum class` for type safety.
+
+Note that one operator we can't generate is the conversion to `bool`, so you must do `if ( bool( x & y ) )`.
