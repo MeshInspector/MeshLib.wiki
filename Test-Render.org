@@ -30,4 +30,5 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Intel        | HD Graphics 530         | 31.0.101.2111     | 2560 x 1440           |  Off | 0.0.128.2     | Windows 10   | 35.8               |
 | Nvidia       | GeForce GTX 970         | 516.94            | 2560 x 1440           |   8  | 0.0.128.2     | Windows 11   | 60 (Maximal)       |
 | AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |  Off | 2.4.0.159     | Arch Linux   | 81.3       |
+| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |   4  | 2.4.0.159     | Arch Linux   | 72.5       |
 | AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |   8  | 2.4.0.159     | Arch Linux   | 60.3       |
