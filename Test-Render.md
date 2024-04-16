@@ -1,7 +1,20 @@
+## How to run the test
+
+1. Start MeshInspector with `-develop` command line option. 
+2. Go to `Test` tab of the ribbon.
+3. Click on `Test Render` to open the dialog.
+4. Click on `Create Mesh` in the dialog.
+5. Click `Start` to run the test.
+6. Put the value `Avg. FPS` in the table below:
+
+![image](https://github.com/MeshInspector/MeshLib/assets/3136125/282bbe5f-8a09-4b24-a275-4a9abd4ed2ff)
+
+## Results 
+
 Below are the results of running Test Render with default 2M triangle sphere on various graphics cards:
 
 | Manufacturer | Model                   | Driver version    | Screen resolution     | MSAA | MeshInspector |  OS          | FPS                |
-|--------------+-------------------------+-------------------+-----------------------+------+---------------+--------------+--------------------+
+|--------------|-------------------------|-------------------|-----------------------|------|---------------|--------------|--------------------|
 | Nvidia       | GeForce GTX Titan X     | 516.94            | 1920 x 1200           |      | 0.0.127.22    | Windows 10   | 60 (Maximal)       |
 | Nvidia       | GeForce GTX 1080 Ti     | 510.60            | 2560 x 1440           |      | 0.0.127.22    | Ubuntu 20.04 | 60 (Maximal)       |
 | Intel        | HD Graphics 620         | 30.0.100.9865     | 2560 x 1440           |      | 0.0.127.29    | Windows 10   | 16                 |
@@ -12,13 +25,12 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | AMD          | Radeon Vega 8 (Cezanne) | 5.15.0-56-generic | 1440 x 900            |   8  | 0.0.127.43    | Ubuntu 22.04 | 34                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200           |  Off | 0.0.127.35    | Windows 10   | 20                 |
 | Intel        | HD Graphics 4000        | 10.18.10.5161     | 1920 x 1200           |   8  | 0.0.127.35    | Windows 10   | 12                 |
-| Apple        | M2 Pro                  |MacOS 13.4 embedded| 3456 x 1958           |  Off | 2.2.0.79     | Ventura 13.4 | 120 (Maximal)
-| Apple        | M2 Pro                  |MacOS 13.4 embedded| 3456 x 1958           |  4   | 2.2.0.79     | Ventura 13.4 | 120 (Maximal)
-| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |  Off | 0.0.128.2    | Ventura 13.0 | 66.0 
-| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |  4   | 0.0.128.2    | Ventura 13.0 | 39.6 
-| Apple        | Intel Iris 1536 MB      |MacOS 12.6 embedded| 1920 x 1080           |  Off | 0.0.128.21   | Monterey 12.6| 42.8   
-| Apple        | Intel Iris 1536 MB      |MacOS 12.6 embedded| 1920 x 1080           |  8   | 0.0.128.21   | Monterey 12.6| 24.6  
-|
+| Apple        | M2 Pro                  |MacOS 13.4 embedded| 3456 x 1958           |  Off | 2.2.0.79      | Ventura 13.4 | 120 (Maximal)      |
+| Apple        | M2 Pro                  |MacOS 13.4 embedded| 3456 x 1958           |  4   | 2.2.0.79      | Ventura 13.4 | 120 (Maximal)      |
+| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |  Off | 0.0.128.2     | Ventura 13.0 | 66.0               |
+| Apple        | M1, 7-Core GPU          |MacOS 13.0 embedded| 2560 x 1440           |  4   | 0.0.128.2     | Ventura 13.0 | 39.6               |
+| Apple        | Intel Iris 1536 MB      |MacOS 12.6 embedded| 1920 x 1080           |  Off | 0.0.128.21    | Monterey 12.6| 42.8               |
+| Apple        | Intel Iris 1536 MB      |MacOS 12.6 embedded| 1920 x 1080           |  8   | 0.0.128.21    | Monterey 12.6| 24.6               |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768            |  Off | 0.0.127.36    | Windows 10   | 15                 |
 | Nvidia       | GeForce 310M            | 342.01            | 1366 x 768            |   8  | 0.0.127.36    | Windows 10   | 8                  |
 | Nvidia       | GeForce GTX 1050 Ti     | 526.98 Game Ready | 1920 x 1080           |      | 0.0.127.36    | Windows 10   | 60 (Maximal)       |
@@ -29,6 +41,6 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | Intel        | HD Graphics 530         | 31.0.101.2111     | 2560 x 1440           |   8  | 0.0.128.2     | Windows 10   | 21.9               |
 | Intel        | HD Graphics 530         | 31.0.101.2111     | 2560 x 1440           |  Off | 0.0.128.2     | Windows 10   | 35.8               |
 | Nvidia       | GeForce GTX 970         | 516.94            | 2560 x 1440           |   8  | 0.0.128.2     | Windows 11   | 60 (Maximal)       |
-| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |  Off | 2.4.0.159     | Arch Linux   | 81.3       |
-| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |   4  | 2.4.0.159     | Arch Linux   | 72.5       |
-| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840           |   8  | 2.4.0.159     | Arch Linux   | 60.3       |
+| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |  Off | 2.4.0.159     | Arch Linux   | 81.3       |
+| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |   4  | 2.4.0.159     | Arch Linux   | 72.5       |
+| AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |   8  | 2.4.0.159     | Arch Linux   | 60.3       |
