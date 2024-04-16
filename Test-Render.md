@@ -9,6 +9,16 @@
 
 ![image](https://github.com/MeshInspector/MeshLib/assets/3136125/282bbe5f-8a09-4b24-a275-4a9abd4ed2ff)
 
+## How to change MSAA setting
+
+1. Go to `Home` tab of the ribbon.
+2. Click on `Settings` to open the dialog.
+3. Select `3D View` tab in the dialog.
+4. Change the setting in MSAA group.
+5. Restart the application to apply new settings.
+
+![image](https://github.com/MeshInspector/MeshLib/assets/3136125/ce13a039-bf35-4a75-ae37-242467019d71)
+
 ## Results 
 
 Below are the results of running Test Render with default 2M triangle sphere on various graphics cards:
