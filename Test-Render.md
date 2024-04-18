@@ -54,3 +54,4 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |  Off | 2.4.0.159     | Arch Linux   | 81.3       |
 | AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |   4  | 2.4.0.159     | Arch Linux   | 72.5       |
 | AMD          | Radeon 780M             | Linux 6.9.0-rc4, Mesa 24.0.5 | 2944 x 1840        |   8  | 2.4.0.159     | Arch Linux   | 60.3       |
+| Nvidia       | GeForce RTX 4050 Laptop | 31.0.101.2111     | 1920 x 1080 zoom 125% |   8  | 2.4.0.192      | Win 11      | 236.9              |
