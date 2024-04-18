@@ -58,3 +58,4 @@ Below are the results of running Test Render with default 2M triangle sphere on 
 | AMD          | Radeon RX Vega 7        | Linux 6.6.27-1-lts | 1920 x 1080          |   8  | 2.4.0.193      | Arch Linux  | 59.1               |
 | Nvidia       | GeForce RTX 3060        | 546.12            | 3840 x 2160 zoom 150% |   8  | 2.4.0.197     | Windows 11   | 58.9               |
 | Nvidia       | GeForce RTX 4060 Laptop | 552.22 Game Ready | 2560 x 1440 zoom 150% |   2  | 2.4.0.197      | Windows 11  | 161.9              |
+| Nvidia       | RTX A2000 12GB/PCIe/SSE2 | 4.3.0 NVIDIA 551.52 | 2560 x 1440         |  16  | 2.4.0.198      | Windows 11  | 59.1              |
