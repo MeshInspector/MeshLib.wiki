@@ -7,9 +7,10 @@ Since the number of exposed entities is huge, this process is not instantaneous 
 Below measurements were made on a computer with
 ```
 OS: Windows 11
-CPU: Model Name AMD Ryzen 9 3900X 12-Core Processor, 24 Concurrent Threads
+CPU: AMD Ryzen 9 3900X 12-Core Processor, 24 Concurrent Threads
 Memory: 64 Gb
 ```
+and the best timing from several attempts with the same parameters is put in the table.
 
 ## Release configuration
 
@@ -51,3 +52,23 @@ These are much faster, but the peak memory consumption increases proportionally 
 |  32        | 32           |  3 min  9 sec |         |
 
 The best building times are reached with the number of threads equal to CPU concurrency, and somewhat larger number of fragments.
+
+## Debug configuration
+
+This configuration is much faster to build and can be used for monitoring in regular builds, the command is
+```
+scripts\mrbind\generate_win.bat -B -j NumThreads NUM_FRAGMENTS=NumFragments MODE=none
+```
+
+Time measurements:
+| NumThreads | NumFragments | Build Time    | Comment |
+| ---------- | ------------ | ------------- | ------- |
+|  12        | 12           |  1 min 44 sec |         |
+|  16        | 16           |  1 min 41 sec |         |
+|  20        | 20           |  1 min 41 sec |         |
+|  24        | 24           |  1 min 36 sec | Fastest |
+|  24        | 32           |  1 min 53 sec |         |
+|  26        | 26           |  1 min 41 sec |         |
+
+The best building times are reached with the number of threads equal to CPU concurrency and the same number fragments (unlike Release configuration, where more fragments is preferable).
+
