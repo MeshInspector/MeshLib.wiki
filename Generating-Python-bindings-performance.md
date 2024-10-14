@@ -1,5 +1,3 @@
-# Generating Python bindings performance
-
 All C++ functions and classes are automatically exposed to Python using `MRBind`, see [more](https://github.com/MeshInspector/MeshLib/blob/master/scripts/mrbind/README.md).
 
 Since the number of exposed entities is huge, this process is not instantaneous and proper build settings are crucial for best performance.
