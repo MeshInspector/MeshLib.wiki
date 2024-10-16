@@ -8,14 +8,85 @@ Let us take an example point cloud of a triumphal arch from Eastern Europe, cont
 
 Blue points have normals toward the camera, and yellow ones - away from camera. So the lack of consistent orientation is visible.
 
-# Data files
+### Open3D
+
+[Open3D](https://www.open3d.org/) is a library with Python interface, that can solve this task as follows:
+```python
+import open3d as o3d
+import time
+
+pcd = o3d.io.read_point_cloud("arch-unoriented_normals.xyzn")
+
+start = time.time()
+pcd.orient_normals_consistent_tangent_plane(16)
+end = time.time()
+print('Open3d orient normals time: ', end - start, 'sec')
+
+o3d.io.write_point_cloud("arch-open3d-orientation.xyzn", pcd)
+```
+Open3D result:
+
+![arch-open3d-orientation](https://github.com/user-attachments/assets/c2d5e693-0feb-4cd0-838f-71c0780f22c1)
+
+Red arrows point on the places with incorrect orientation of normals, which are numerous.
+
+### CloudCompare
+
+CloudCompare is a free software implementing normal orientation algorithm. Here it was launched from UI.
+
+1. Open input file as ASCII cloud:
+
+![image](https://github.com/user-attachments/assets/a8cb2d8c-6568-426d-a5ac-88b7b813b27a)
+
+2. Select imported object and Orient normals with Minimum Spanning Tree with 16 neighbors of each node:
+
+![image](https://github.com/user-attachments/assets/1f701faf-8045-4905-ba00-7cdd362a2783)
+
+![image](https://github.com/user-attachments/assets/4132df11-2779-4a76-9f8d-69af12666edd)
+
+3. Invert all normals (since they are formed on step 2. mostly inside) and export the result in file.
+
+CloudCompare result:
+
+![arch-cloudcompare-orientation](https://github.com/user-attachments/assets/1c7bd161-709d-4add-b1a4-5fef1dbb96a8)
+
+Red arrows point on the places with incorrect orientation of normals, which are less numerous than in Open3D, but still visible.
+
+### MeshLib
+
+Advanced normals orientation of MeshLib can be invoked from Python as well:
+
+```python
+import meshlib.mrmeshpy as mr
+import time
+
+cloud = mr.loadPoints("arch-unoriented_normals.xyzn")
+
+start = time.time()
+settings = mr.TriangulationHelpersSettings()
+settings.numNeis = 16
+allLocal = mr.buildUnitedLocalTriangulations(cloud, settings)
+cloud.normals = mr.makeOrientedNormals(cloud, allLocal)
+end = time.time()
+print('MeshLib make oriented normals: ', end - start, 'sec')
+
+mr.savePoints(cloud, "arch-meshlib-normals.xyzn")
+```
+
+MeshLib result:
+
+![arch-meshlib-normals](https://github.com/user-attachments/assets/d6524d70-295c-4e13-9aea-6bcb20c191e8)
+
+No visual inconsistencies in the normals can be seen.
+
+### Data files
 
 * [arch-unoriented_normals.xyzn.zip](https://github.com/user-attachments/files/17394258/arch-unoriented_normals.xyzn.zip)
 * [arch-open3d-orientation.xyzn.zip](https://github.com/user-attachments/files/17394327/arch-open3d-orientation.xyzn.zip)
 * [arch-cloudcompare-orientation.xyzn.zip](https://github.com/user-attachments/files/17394331/arch-cloudcompare-orientation.xyzn.zip)
 * [arch-meshlib-normals.xyzn.zip](https://github.com/user-attachments/files/17394336/arch-meshlib-normals.xyzn.zip)
 
-# Performance measurements
+### Performance measurements
 
 Apart of result correctness, the performance of the implementations is also very important especially for huge point clouds.
 
