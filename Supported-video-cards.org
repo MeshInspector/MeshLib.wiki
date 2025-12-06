@@ -9,6 +9,6 @@ MeshLib has been tested on graphics cards as follows:
 | Nvidia       | GeForce GT 230M         | 342.01            | 2020.10.23      | works fine, no issues |
 | AMD          | Radeon RX550/550 Series | 26.20.15029.27017 | 2020.10.13      | works fine, no issues |
 | Intel        | HD Graphics 530         | 31.0.101.2112     | 2024            | works fine, no issues with alpha sort |
-| Intel        | HD Graphics 520         | 25.20.100.6518    | 2025.12.06      | alpha sort makes object disappear, depth peeling works fine |
+| Intel        | HD Graphics 520         | 31.0.101.2112     | 2025.12.06      | works fine, no issues with alpha sort |
 | Intel        | HD Graphics 4600        | 20.19.15.5144     | 2020.10.21      | works fine, empty lines in stdout |
 | Intel        | HD Graphics 4000        | 10.18.10.5146     | 2025.12.06      | OpenGL 3.3, depth peeling works fine (but slow)     |
