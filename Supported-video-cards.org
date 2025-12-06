@@ -1,6 +1,6 @@
 MeshLib has been tested on graphics cards as follows:
 
-| Manufacturer | Model                   | Driver version    | MeshLib version | Comments              |
+| Manufacturer | Model                   | Driver version    | MeshLib date    | Comments              |
 |--------------+-------------------------+-------------------+-----------------+----------------------+
 | Nvidia       | GeForce RTX 2060        | 452.06            | 2020.10.13      | works fine, no issues |
 | Nvidia       | GeForce GTX Titan X     | 441.12            | 2020.10.13      | works fine, no issues |
@@ -9,6 +9,6 @@ MeshLib has been tested on graphics cards as follows:
 | Nvidia       | GeForce GT 230M         | 342.01            | 2020.10.23      | works fine, no issues |
 | AMD          | Radeon RX550/550 Series | 26.20.15029.27017 | 2020.10.13      | works fine, no issues |
 | Intel        | HD Graphics 530         | 27.20.100.7990    | 2020.10.13      | works fine, no issues |
-| Intel        | HD Graphics 520         | 25.20.100.6518    | 2020.10.13      | alpha sort makes object disappear |
+| Intel        | HD Graphics 520         | 25.20.100.6518    | 2025.12.06      | alpha sort makes object disappear, depth peeling works fine |
 | Intel        | HD Graphics 4600        | 20.19.15.5144     | 2020.10.21      | works fine, empty lines in stdout |
-| Intel        | HD Graphics 4000        | 10.18.10.5146     | 2020.10.23      | no points visible     |
+| Intel        | HD Graphics 4000        | 10.18.10.5146     | 2025.12.06      | OpenGL 3.3, depth peeling works fine (but slow)     |
