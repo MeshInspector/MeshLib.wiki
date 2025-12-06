@@ -12,3 +12,5 @@ MeshLib has been tested on graphics cards as follows:
 | Intel        | HD Graphics 520         | 31.0.101.2112     | 2025.12.06      | works fine, no issues with alpha sort |
 | Intel        | HD Graphics 4600        | 20.19.15.5144     | 2020.10.21      | works fine, empty lines in stdout |
 | Intel        | HD Graphics 4000        | 10.18.10.5146     | 2025.12.06      | OpenGL 3.3, depth peeling works fine (but slow)     |
+
+On Windows, please search for the latest drivers at [[https://www.catalog.update.microsoft.com/][www.catalog.update.microsoft.com]] (MS auto-update is not always able to find them by itself).
